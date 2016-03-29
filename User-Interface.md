@@ -6,8 +6,4 @@ Below the Summoner Info area the application has a tab view that currently serve
 
 Eventually, the user will see more information to the right of the match history. This area will contain averages of the user's performance in similar areas that are displayed in the match history.
 
-Known issues (to be fixed in future updates):
-* The app takes a very long time to load the first time (around 45 seconds). This is because we are pulling match details from Riot's API for every match in the user's match history. This information is stored during this process, so that when the user reopens the app, the UI should respond much faster (around 6 seconds).
-* While the app is starting, the match history gets built in the same thread as the rest of the UI, and as a result the app won't show until it is finished loading the match history.
-
 ![App UI](http://i.imgur.com/gRgqnCW.png)
