@@ -6,4 +6,4 @@ Below the Summoner Info area the application has a tab view that currently serve
 
 Eventually, the user will see more information to the right of the match history. This area will contain averages of the user's performance in similar areas that are displayed in the match history.
 
-![App UI](http://i.imgur.com/gRgqnCW.png)
+![App UI](http://i.imgur.com/UAlX9Ep.png)
